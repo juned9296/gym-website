@@ -1,0 +1,32 @@
+{
+  "files": {
+    "main.css": "/gym-website/static/css/main.02e1f9aa.css",
+    "main.js": "/gym-website/static/js/main.4480ae46.js",
+    "static/js/453.c04321f0.chunk.js": "/gym-website/static/js/453.c04321f0.chunk.js",
+    "static/media/peakpx.jpg": "/gym-website/static/media/peakpx.b7af7aa33d361a5b2116.jpg",
+    "static/media/image5.jpg": "/gym-website/static/media/image5.f8c5f625a0250ad89012.jpg",
+    "static/media/WhatsApp_icon.png": "/gym-website/static/media/WhatsApp_icon.31d4b1d27126bcc1f665.png",
+    "static/media/image2.jpg": "/gym-website/static/media/image2.e1d1be9318cf7bc4b412.jpg",
+    "static/media/register-pic.jpg": "/gym-website/static/media/register-pic.f3719bc3a0a14b7ced1e.jpg",
+    "static/media/image3.jpg": "/gym-website/static/media/image3.ee9dc6a4d56c13db951e.jpg",
+    "static/media/image7.jpg": "/gym-website/static/media/image7.c7d95e77d8cd47025d21.jpg",
+    "static/media/image1.jpg": "/gym-website/static/media/image1.f1ef64c07f336c0d8eb1.jpg",
+    "static/media/about-pic.jpg": "/gym-website/static/media/about-pic.dafb71d32cfbf55ddda9.jpg",
+    "static/media/image6.jpg": "/gym-website/static/media/image6.999ebb41da782982ac44.jpg",
+    "static/media/Image4.jpg": "/gym-website/static/media/Image4.1f8248292b87c1618f92.jpg",
+    "static/media/image8.jpg": "/gym-website/static/media/image8.554903e0d0bc100cbdbe.jpg",
+    "static/media/call.png": "/gym-website/static/media/call.e1320f486fb50768c149.png",
+    "static/media/slick.svg": "/gym-website/static/media/slick.2630a3e3eab21c607e21.svg",
+    "static/media/slick.eot": "/gym-website/static/media/slick.a4e97f5a2a64f0ab1323.eot",
+    "static/media/slick.ttf": "/gym-website/static/media/slick.c94f7671dcc99dce43e2.ttf",
+    "static/media/slick.woff": "/gym-website/static/media/slick.295183786cd8a1389865.woff",
+    "index.html": "/gym-website/index.html",
+    "main.02e1f9aa.css.map": "/gym-website/static/css/main.02e1f9aa.css.map",
+    "main.4480ae46.js.map": "/gym-website/static/js/main.4480ae46.js.map",
+    "453.c04321f0.chunk.js.map": "/gym-website/static/js/453.c04321f0.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.02e1f9aa.css",
+    "static/js/main.4480ae46.js"
+  ]
+}
